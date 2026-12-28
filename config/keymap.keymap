@@ -7,7 +7,7 @@
 &mt {
     tapping-term-ms = <180>;
     flavor = "balanced";
-    quick-tap-ms = <175>;
+    quick-tap-ms = <174>;
 };
 
 / {
