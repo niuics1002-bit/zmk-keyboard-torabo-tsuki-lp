@@ -37,7 +37,7 @@
         };
 
         layer7 {
-            bindings = <&lt 7 INTERNATIONAL_5>;
+            bindings = <&lt 7 DELETE>;
             key-positions = <59 60>;
         };
 
@@ -84,7 +84,7 @@
         };
 
         henkan {
-            bindings = <&kp INT4>;
+            bindings = <&kp INT5>;
             key-positions = <58 57>;
         };
     };
